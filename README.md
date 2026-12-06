@@ -16,3 +16,23 @@ https://github.com/mariab306/chatgpt-clone
 ### 1. Start the MySQL Database
 ```bash
 docker-compose up -d
+```
+
+### 2. Start the Python Flask Backend
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+Create a `backend/.env` file with your database credentials and `GEMINI_API_KEY`, then run:
+```bash
+python app.py
+```
+
+### 3. Start the React Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
